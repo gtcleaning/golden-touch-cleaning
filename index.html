@@ -1,269 +1,241 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Golden Touch Cleaning & Maintenance LLC - Professional commercial cleaning services in Los Angeles County, San Bernardino County and surrounding areas." />
-  <title>Golden Touch Cleaning & Maintenance LLC</title>
-  <style>
-    :root{
-      --navy:#072744;
-      --navy2:#0a355b;
-      --gold:#d99a18;
-      --light:#f6f7f9;
-      --text:#172033;
-      --white:#ffffff;
-    }
-    *{box-sizing:border-box}
-    html{scroll-behavior:smooth}
-    body{
-      margin:0;
-      font-family:Arial, Helvetica, sans-serif;
-      color:var(--text);
-      background:#fff;
-      line-height:1.5;
-    }
-    a{text-decoration:none;color:inherit}
-    .topbar{
-      background:var(--navy);
-      color:#fff;
-      padding:8px 5%;
-      font-size:14px;
-      display:flex;
-      gap:20px;
-      justify-content:space-between;
-      flex-wrap:wrap;
-    }
-    header{
-      position:sticky;
-      top:0;
-      z-index:20;
-      background:#fff;
-      box-shadow:0 2px 10px rgba(0,0,0,.08);
-    }
-    nav{
-      max-width:1200px;
-      margin:auto;
-      min-height:78px;
-      padding:12px 24px;
-      display:flex;
-      align-items:center;
-      justify-content:space-between;
-      gap:20px;
-    }
-    .brand{
-      display:flex;
-      align-items:center;
-      gap:12px;
-      color:var(--navy);
-      font-weight:800;
-    }
-    .logo{
-      width:58px;height:58px;border:2px solid var(--gold);
-      border-radius:50%;
-      display:grid;place-items:center;
-      color:var(--gold);
-      font-size:30px;
-      font-family:Georgia,serif;
-      font-weight:bold;
-      background:#fff;
-    }
-    .brand small{display:block;font-size:12px;letter-spacing:.4px}
-    .links{
-      display:flex;
-      gap:18px;
-      font-size:14px;
-      font-weight:700;
-      align-items:center;
-    }
-    .btn{
-      display:inline-block;
-      background:var(--gold);
-      color:#fff;
-      padding:13px 20px;
-      border-radius:4px;
-      font-weight:800;
-      border:none;
-      cursor:pointer;
-    }
-    .btn.outline{
-      background:transparent;
-      border:1px solid #fff;
-      margin-left:8px;
-    }
-    .hero{
-      background:
-        linear-gradient(90deg,rgba(4,29,53,.96) 0%,rgba(4,29,53,.84) 45%,rgba(4,29,53,.3) 100%),
-        url('https://images.unsplash.com/photo-1527515637462-cff94eecc1ac?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
-      color:#fff;
-      min-height:540px;
-      display:flex;
-      align-items:center;
-    }
-    .hero-inner{
-      width:min(1200px,90%);
-      margin:auto;
-      padding:70px 0;
-    }
-    .eyebrow{
-      color:#f0b436;
-      font-weight:800;
-      letter-spacing:.5px;
-    }
-    h1{
-      font-size:clamp(42px,7vw,74px);
-      line-height:1.0;
-      max-width:720px;
-      margin:12px 0 20px;
-    }
-    .hero p{
-      max-width:600px;
-      font-size:18px;
-      margin-bottom:28px;
-    }
-    .section{
-      max-width:1200px;
-      margin:auto;
-      padding:58px 24px;
-    }
-    .section-title{
-      text-align:center;
-      color:var(--navy);
-      font-size:34px;
-      margin:0 0 34px;
-    }
-    .cards{
-      display:grid;
-      grid-template-columns:repeat(4,1fr);
-      gap:16px;
-    }
-    .card{
-      border:1px solid #dde2e8;
-      border-radius:8px;
-      padding:24px 18px;
-      text-align:center;
-      background:#fff;
-      box-shadow:0 6px 18px rgba(15,40,70,.06);
-    }
-    .icon{
-      font-size:34px;
-      margin-bottom:10px;
-    }
-    .card h3{
-      color:var(--navy);
-      font-size:17px;
-      margin:6px 0;
-    }
-    .why{
-      background:var(--navy);
-      color:#fff;
-    }
-    .why-wrap{
-      max-width:1200px;
-      margin:auto;
-      padding:55px 24px;
-    }
-    .why h2{font-size:34px;margin-top:0}
-    .why-grid{
-      display:grid;
-      grid-template-columns:repeat(3,1fr);
-      gap:22px;
-    }
-    .why-item{
-      border-left:3px solid var(--gold);
-      padding-left:16px;
-    }
-    .why-item h3{margin:0 0 6px;color:#f2b63c}
-    .contact-strip{
-      background:#fff;
-      padding:45px 24px;
-    }
-    .contact-grid{
-      max-width:1100px;
-      margin:auto;
-      display:grid;
-      grid-template-columns:repeat(4,1fr);
-      gap:16px;
-    }
-    .contact-card{
-      text-align:center;
-      border:1px solid #e1e5ea;
-      padding:22px 10px;
-      border-radius:8px;
-    }
-    .contact-card .lang{
-      display:inline-block;
-      background:var(--navy);
-      color:#fff;
-      font-size:12px;
-      border-radius:99px;
-      padding:4px 10px;
-      margin-bottom:8px;
-    }
-    .contact-card.es .lang{background:var(--gold)}
-    .contact-card strong{
-      display:block;
-      color:var(--navy);
-      margin:7px 0;
-    }
-    .contact-card a{
-      font-weight:800;
-      font-size:19px;
-      color:var(--navy);
-    }
-    .bottom{
-      background:var(--light);
-      border-top:1px solid #e6e9ee;
-    }
-    .bottom-grid{
-      max-width:1200px;
-      margin:auto;
-      padding:55px 24px;
-      display:grid;
-      grid-template-columns:1.1fr .9fr 1fr;
-      gap:32px;
-    }
-    .bottom h3{color:var(--navy)}
-    ul.clean{padding-left:18px}
-    .quote-box{
-      background:#fff;
-      border-radius:8px;
-      padding:24px;
-      box-shadow:0 6px 20px rgba(0,0,0,.06);
-    }
-    .quote-box input,.quote-box textarea{
-      width:100%;
-      padding:12px;
-      margin:6px 0;
-      border:1px solid #ccd3dc;
-      border-radius:4px;
-      font:inherit;
-    }
-    .quote-box textarea{min-height:110px;resize:vertical}
-    footer{
-      background:#051f36;
-      color:#fff;
-      padding:28px 24px;
-      text-align:center;
-    }
-    footer a{color:#f2b63c}
-    @media(max-width:900px){
-      .links{display:none}
-      .cards{grid-template-columns:repeat(2,1fr)}
-      .why-grid{grid-template-columns:1fr 1fr}
-      .contact-grid{grid-template-columns:1fr 1fr}
-      .bottom-grid{grid-template-columns:1fr}
-      h1{font-size:48px}
-    }
-    @media(max-width:560px){
-      .cards,.why-grid,.contact-grid{grid-template-columns:1fr}
-      .hero{min-height:500px}
-      .hero-inner{padding:50px 0}
-      h1{font-size:41px}
-      nav{padding:10px 16px}
-      .brand div:last-child{font-size:14px}
-    }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Golden Touch Cleaning & Maintenance LLC - Professional commercial cleaning services in Southern California.">
+<title>Golden Touch Cleaning & Maintenance LLC</title>
+<style>
+:root{
+  --navy:#072744;
+  --navy2:#0d365a;
+  --gold:#d8a12b;
+  --cream:#f8f5ee;
+  --text:#172033;
+  --white:#fff;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:Arial,Helvetica,sans-serif;
+  color:var(--text);
+  background:#fff;
+  line-height:1.5;
+}
+a{text-decoration:none;color:inherit}
+.topbar{
+  background:var(--navy);
+  color:#fff;
+  padding:9px 5%;
+  display:flex;
+  justify-content:space-between;
+  flex-wrap:wrap;
+  gap:10px;
+  font-size:14px;
+}
+header{
+  background:#fff;
+  position:sticky;
+  top:0;
+  z-index:10;
+  box-shadow:0 2px 12px rgba(0,0,0,.08);
+}
+nav{
+  max-width:1180px;
+  margin:auto;
+  min-height:78px;
+  padding:12px 22px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:20px;
+}
+.brand{
+  display:flex;
+  align-items:center;
+  gap:12px;
+  color:var(--navy);
+  font-weight:800;
+}
+.logo{
+  width:58px;
+  height:58px;
+  border:2px solid var(--gold);
+  border-radius:50%;
+  display:grid;
+  place-items:center;
+  color:var(--gold);
+  font:700 30px Georgia,serif;
+  background:#fff;
+}
+.brand small{display:block;font-size:12px}
+.links{display:flex;gap:20px;font-size:14px;font-weight:700}
+.hero{
+  min-height:590px;
+  display:flex;
+  align-items:center;
+  color:#fff;
+  background:
+    linear-gradient(90deg,rgba(4,28,51,.96) 0%,rgba(4,28,51,.83) 44%,rgba(4,28,51,.30) 100%),
+    url('https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=1800&q=85') center/cover no-repeat;
+}
+.hero-inner{
+  width:min(1180px,90%);
+  margin:auto;
+  padding:78px 0;
+}
+.eyebrow{
+  color:#f1bc45;
+  font-weight:800;
+  letter-spacing:.7px;
+  font-size:14px;
+}
+h1{
+  font-size:clamp(42px,7vw,72px);
+  line-height:1;
+  margin:12px 0 20px;
+  max-width:760px;
+}
+.hero p{
+  max-width:620px;
+  font-size:19px;
+  margin:0 0 30px;
+}
+.cta-row{display:flex;gap:12px;flex-wrap:wrap}
+.btn{
+  display:inline-block;
+  padding:13px 20px;
+  border-radius:5px;
+  font-weight:800;
+}
+.btn.gold{background:var(--gold);color:#fff}
+.btn.light{border:1px solid #fff;color:#fff}
+.section{
+  max-width:1180px;
+  margin:auto;
+  padding:64px 22px;
+}
+.section-title{
+  text-align:center;
+  color:var(--navy);
+  font-size:34px;
+  margin:0 0 12px;
+}
+.section-subtitle{
+  max-width:720px;
+  margin:0 auto 34px;
+  text-align:center;
+  color:#5d6774;
+}
+.photo-strip{
+  display:grid;
+  grid-template-columns:1.2fr 1fr 1fr;
+  gap:16px;
+  margin-top:34px;
+}
+.photo{
+  min-height:235px;
+  border-radius:10px;
+  background-size:cover;
+  background-position:center;
+  box-shadow:0 8px 24px rgba(0,0,0,.12);
+}
+.photo.large{min-height:360px}
+.photo1{background-image:url('https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=1000&q=85')}
+.photo2{background-image:url('https://images.unsplash.com/photo-1527515637462-cff94eecc1ac?auto=format&fit=crop&w=1000&q=85')}
+.photo3{background-image:url('https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=1000&q=85')}
+.cards{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:16px;
+}
+.card{
+  background:#fff;
+  border:1px solid #e0e5eb;
+  border-radius:9px;
+  padding:24px 18px;
+  text-align:center;
+  box-shadow:0 6px 18px rgba(15,40,70,.06);
+}
+.icon{font-size:34px}
+.card h3{color:var(--navy);margin:8px 0 6px;font-size:17px}
+.why{background:var(--navy);color:#fff}
+.why-wrap{max-width:1180px;margin:auto;padding:60px 22px}
+.why h2{font-size:34px;margin:0 0 30px}
+.why-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.why-item{border-left:3px solid var(--gold);padding-left:16px}
+.why-item h3{color:#f1bc45;margin:0 0 6px}
+.contact{
+  background:var(--cream);
+}
+.contact-grid{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:16px;
+}
+.contact-card{
+  background:#fff;
+  border-radius:9px;
+  text-align:center;
+  padding:24px 12px;
+  box-shadow:0 5px 16px rgba(0,0,0,.06);
+}
+.lang{
+  display:inline-block;
+  padding:4px 10px;
+  border-radius:20px;
+  color:#fff;
+  background:var(--navy);
+  font-size:12px;
+  font-weight:700;
+}
+.es .lang{background:var(--gold)}
+.contact-card strong{display:block;color:var(--navy);margin:8px 0}
+.contact-card a{display:block;color:var(--navy);font-weight:800;font-size:19px}
+.about-grid{
+  display:grid;
+  grid-template-columns:1.2fr .8fr;
+  gap:40px;
+  align-items:start;
+}
+.about-grid h3{color:var(--navy);font-size:26px;margin-top:0}
+.area-list{columns:2;padding-left:20px}
+.email-box{
+  margin-top:26px;
+  padding:18px;
+  background:var(--navy);
+  color:#fff;
+  border-radius:8px;
+}
+.email-box a{color:#f1bc45;font-weight:800}
+footer{
+  background:#041e34;
+  color:#fff;
+  text-align:center;
+  padding:28px 20px;
+}
+footer a{color:#f1bc45}
+@media(max-width:900px){
+  .links{display:none}
+  .cards{grid-template-columns:repeat(2,1fr)}
+  .why-grid{grid-template-columns:1fr 1fr}
+  .contact-grid{grid-template-columns:1fr 1fr}
+  .photo-strip{grid-template-columns:1fr 1fr}
+  .photo.large{grid-column:1/-1}
+  .about-grid{grid-template-columns:1fr}
+}
+@media(max-width:560px){
+  .hero{min-height:545px;background-position:58% center}
+  .hero-inner{padding:55px 0}
+  h1{font-size:42px}
+  .cards,.why-grid,.contact-grid,.photo-strip{grid-template-columns:1fr}
+  .photo.large{grid-column:auto;min-height:275px}
+  .photo{min-height:220px}
+  .area-list{columns:1}
+  nav{padding:10px 16px}
+}
+</style>
 </head>
 <body>
 
@@ -279,36 +251,45 @@
       <div>GOLDEN TOUCH<small>CLEANING & MAINTENANCE LLC</small></div>
     </a>
     <div class="links">
-      <a href="#home">HOME</a>
       <a href="#services">SERVICES</a>
-      <a href="#about">ABOUT US</a>
       <a href="#why">WHY CHOOSE US</a>
-      <a href="#areas">SERVICE AREAS</a>
+      <a href="#about">ABOUT US</a>
       <a href="#contact">CONTACT</a>
-      <a class="btn" href="#quote">GET A FREE QUOTE</a>
     </div>
   </nav>
 </header>
 
 <section class="hero" id="home">
   <div class="hero-inner">
-    <div class="eyebrow">PROFESSIONAL. RELIABLE. DETAIL-ORIENTED.</div>
+    <div class="eyebrow">PROFESSIONAL • RELIABLE • DETAIL-ORIENTED</div>
     <h1>PROFESSIONAL COMMERCIAL CLEANING SERVICES</h1>
-    <p>Dependable commercial cleaning and maintenance services for offices, clinics, buildings, and post-construction properties.</p>
-    <a class="btn" href="#quote">GET A FREE QUOTE</a>
-    <a class="btn outline" href="#services">OUR SERVICES</a>
+    <p>Dependable commercial cleaning and maintenance for offices, clinics, commercial buildings and post-construction properties.</p>
+    <div class="cta-row">
+      <a class="btn gold" href="tel:+15623366488">CALL US TODAY</a>
+      <a class="btn light" href="#services">OUR SERVICES</a>
+    </div>
   </div>
 </section>
 
 <section class="section" id="services">
   <h2 class="section-title">OUR COMMERCIAL CLEANING SERVICES</h2>
+  <p class="section-subtitle">Professional cleaning solutions designed to help businesses maintain clean, healthy and welcoming spaces.</p>
+
+  <div class="photo-strip">
+    <div class="photo photo1 large" aria-label="Professional cleaning team"></div>
+    <div class="photo photo2" aria-label="Commercial cleaning"></div>
+    <div class="photo photo3" aria-label="Clean modern office"></div>
+  </div>
+
+  <div style="height:34px"></div>
+
   <div class="cards">
     <div class="card"><div class="icon">🏢</div><h3>Office Cleaning</h3><p>Keep your workplace clean, healthy and productive.</p></div>
     <div class="card"><div class="icon">✚</div><h3>Clinics & Medical Facilities</h3><p>Detailed cleaning for professional and medical environments.</p></div>
     <div class="card"><div class="icon">🏬</div><h3>Commercial Buildings</h3><p>Cleaning for lobbies, common areas and commercial facilities.</p></div>
-    <div class="card"><div class="icon">🚧</div><h3>Post-Construction</h3><p>Removal of dust and debris after construction or remodeling.</p></div>
-    <div class="card"><div class="icon">✨</div><h3>Deep Cleaning</h3><p>Thorough cleaning for a deeper, healthier environment.</p></div>
-    <div class="card"><div class="icon">🧴</div><h3>Disinfection Services</h3><p>Disinfection services to help maintain a safer environment.</p></div>
+    <div class="card"><div class="icon">🚧</div><h3>Post-Construction</h3><p>Dust and debris removal after construction or remodeling.</p></div>
+    <div class="card"><div class="icon">✨</div><h3>Deep Cleaning</h3><p>Thorough cleaning for a fresher and healthier environment.</p></div>
+    <div class="card"><div class="icon">🧴</div><h3>Disinfection Services</h3><p>Disinfection services to help maintain safer spaces.</p></div>
     <div class="card"><div class="icon">📅</div><h3>Recurring Cleaning</h3><p>Flexible scheduling to keep your facility consistently clean.</p></div>
     <div class="card"><div class="icon">🧹</div><h3>Maintenance Cleaning</h3><p>Reliable ongoing cleaning support for your business.</p></div>
   </div>
@@ -328,8 +309,9 @@
   </div>
 </section>
 
-<section class="contact-strip" id="contact">
+<section class="section contact" id="contact">
   <h2 class="section-title">CALL US TODAY!</h2>
+  <p class="section-subtitle">Tap any phone number below to call directly from your mobile device.</p>
   <div class="contact-grid">
     <div class="contact-card">
       <span class="lang">ENGLISH</span>
@@ -354,16 +336,20 @@
   </div>
 </section>
 
-<section class="bottom" id="about">
-  <div class="bottom-grid">
+<section class="section" id="about">
+  <div class="about-grid">
     <div>
-      <h3>ABOUT US</h3>
-      <p>Golden Touch Cleaning & Maintenance LLC is a commercial cleaning company committed to providing dependable cleaning and maintenance services. Our goal is to create clean, safe and healthy environments for businesses, employees and customers.</p>
-      <p>We are committed to excellence, integrity and long-term relationships with the businesses we serve.</p>
+      <h3>ABOUT GOLDEN TOUCH</h3>
+      <p>Golden Touch Cleaning & Maintenance LLC is committed to providing dependable commercial cleaning and maintenance services for businesses throughout Southern California.</p>
+      <p>Our goal is to help create clean, safe and welcoming environments while building long-term relationships through professionalism, integrity and consistent service.</p>
+      <div class="email-box">
+        <strong>Email us:</strong><br>
+        <a href="mailto:gtouchcleaningservices@outlook.com">gtouchcleaningservices@outlook.com</a>
+      </div>
     </div>
-    <div id="areas">
+    <div>
       <h3>SERVICE AREAS</h3>
-      <ul class="clean">
+      <ul class="area-list">
         <li>Los Angeles County</li>
         <li>San Bernardino County</li>
         <li>Riverside County</li>
@@ -371,19 +357,6 @@
         <li>Ventura County</li>
         <li>Surrounding areas</li>
       </ul>
-    </div>
-    <div class="quote-box" id="quote">
-      <h3>REQUEST A FREE QUOTE</h3>
-      <form action="mailto:gtouchcleaningservices@outlook.com" method="post" enctype="text/plain">
-        <input name="Name" placeholder="Full Name" required>
-        <input name="Company" placeholder="Company Name">
-        <input name="Phone" placeholder="Phone Number" required>
-        <input name="Email" placeholder="Email Address" type="email">
-        <input name="Address" placeholder="Business Address">
-        <textarea name="Message" placeholder="Tell us what cleaning service you need"></textarea>
-        <button class="btn" type="submit">SEND REQUEST</button>
-      </form>
-      <p style="font-size:12px;color:#657080;margin-bottom:0;">This free form opens the visitor's email app to send the request.</p>
     </div>
   </div>
 </section>
