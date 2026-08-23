@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Golden Touch Cleaning & Maintenance LLC - Professional commercial cleaning services in Los Angeles County, San Bernardino County and surrounding areas." />
+  <title>Golden Touch Cleaning & Maintenance LLC</title>
+  <style>
+    :root{
+      --navy:#072744;
+      --navy2:#0a355b;
+      --gold:#d99a18;
+      --light:#f6f7f9;
+      --text:#172033;
+      --white:#ffffff;
+    }
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{
+      margin:0;
+      font-family:Arial, Helvetica, sans-serif;
+      color:var(--text);
+      background:#fff;
+      line-height:1.5;
+    }
+    a{text-decoration:none;color:inherit}
+    .topbar{
+      background:var(--navy);
+      color:#fff;
+      padding:8px 5%;
+      font-size:14px;
+      display:flex;
+      gap:20px;
+      justify-content:space-between;
+      flex-wrap:wrap;
+    }
+    header{
+      position:sticky;
+      top:0;
+      z-index:20;
+      background:#fff;
+      box-shadow:0 2px 10px rgba(0,0,0,.08);
+    }
+    nav{
+      max-width:1200px;
+      margin:auto;
+      min-height:78px;
+      padding:12px 24px;
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:20px;
+    }
+    .brand{
+      display:flex;
+      align-items:center;
+      gap:12px;
+      color:var(--navy);
+      font-weight:800;
+    }
+    .logo{
+      width:58px;height:58px;border:2px solid var(--gold);
+      border-radius:50%;
+      display:grid;place-items:center;
+      color:var(--gold);
+      font-size:30px;
+      font-family:Georgia,serif;
+      font-weight:bold;
+      background:#fff;
+    }
+    .brand small{display:block;font-size:12px;letter-spacing:.4px}
+    .links{
+      display:flex;
+      gap:18px;
+      font-size:14px;
+      font-weight:700;
+      align-items:center;
+    }
+    .btn{
+      display:inline-block;
+      background:var(--gold);
+      color:#fff;
+      padding:13px 20px;
+      border-radius:4px;
+      font-weight:800;
+      border:none;
+      cursor:pointer;
+    }
+    .btn.outline{
+      background:transparent;
+      border:1px solid #fff;
+      margin-left:8px;
+    }
+    .hero{
+      background:
+        linear-gradient(90deg,rgba(4,29,53,.96) 0%,rgba(4,29,53,.84) 45%,rgba(4,29,53,.3) 100%),
+        url('https://images.unsplash.com/photo-1527515637462-cff94eecc1ac?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
+      color:#fff;
+      min-height:540px;
+      display:flex;
+      align-items:center;
+    }
+    .hero-inner{
+      width:min(1200px,90%);
+      margin:auto;
+      padding:70px 0;
+    }
+    .eyebrow{
+      color:#f0b436;
+      font-weight:800;
+      letter-spacing:.5px;
+    }
+    h1{
+      font-size:clamp(42px,7vw,74px);
+      line-height:1.0;
+      max-width:720px;
+      margin:12px 0 20px;
+    }
+    .hero p{
+      max-width:600px;
+      font-size:18px;
+      margin-bottom:28px;
+    }
+    .section{
+      max-width:1200px;
+      margin:auto;
+      padding:58px 24px;
+    }
+    .section-title{
+      text-align:center;
+      color:var(--navy);
+      font-size:34px;
+      margin:0 0 34px;
+    }
+    .cards{
+      display:grid;
+      grid-template-columns:repeat(4,1fr);
+      gap:16px;
+    }
+    .card{
+      border:1px solid #dde2e8;
+      border-radius:8px;
+      padding:24px 18px;
+      text-align:center;
+      background:#fff;
+      box-shadow:0 6px 18px rgba(15,40,70,.06);
+    }
+    .icon{
+      font-size:34px;
+      margin-bottom:10px;
+    }
+    .card h3{
+      color:var(--navy);
+      font-size:17px;
+      margin:6px 0;
+    }
+    .why{
+      background:var(--navy);
+      color:#fff;
+    }
+    .why-wrap{
+      max-width:1200px;
+      margin:auto;
+      padding:55px 24px;
+    }
+    .why h2{font-size:34px;margin-top:0}
+    .why-grid{
+      display:grid;
+      grid-template-columns:repeat(3,1fr);
+      gap:22px;
+    }
+    .why-item{
+      border-left:3px solid var(--gold);
+      padding-left:16px;
+    }
+    .why-item h3{margin:0 0 6px;color:#f2b63c}
+    .contact-strip{
+      background:#fff;
+      padding:45px 24px;
+    }
+    .contact-grid{
+      max-width:1100px;
+      margin:auto;
+      display:grid;
+      grid-template-columns:repeat(4,1fr);
+      gap:16px;
+    }
+    .contact-card{
+      text-align:center;
+      border:1px solid #e1e5ea;
+      padding:22px 10px;
+      border-radius:8px;
+    }
+    .contact-card .lang{
+      display:inline-block;
+      background:var(--navy);
+      color:#fff;
+      font-size:12px;
+      border-radius:99px;
+      padding:4px 10px;
+      margin-bottom:8px;
+    }
+    .contact-card.es .lang{background:var(--gold)}
+    .contact-card strong{
+      display:block;
+      color:var(--navy);
+      margin:7px 0;
+    }
+    .contact-card a{
+      font-weight:800;
+      font-size:19px;
+      color:var(--navy);
+    }
+    .bottom{
+      background:var(--light);
+      border-top:1px solid #e6e9ee;
+    }
+    .bottom-grid{
+      max-width:1200px;
+      margin:auto;
+      padding:55px 24px;
+      display:grid;
+      grid-template-columns:1.1fr .9fr 1fr;
+      gap:32px;
+    }
+    .bottom h3{color:var(--navy)}
+    ul.clean{padding-left:18px}
+    .quote-box{
+      background:#fff;
+      border-radius:8px;
+      padding:24px;
+      box-shadow:0 6px 20px rgba(0,0,0,.06);
+    }
+    .quote-box input,.quote-box textarea{
+      width:100%;
+      padding:12px;
+      margin:6px 0;
+      border:1px solid #ccd3dc;
+      border-radius:4px;
+      font:inherit;
+    }
+    .quote-box textarea{min-height:110px;resize:vertical}
+    footer{
+      background:#051f36;
+      color:#fff;
+      padding:28px 24px;
+      text-align:center;
+    }
+    footer a{color:#f2b63c}
+    @media(max-width:900px){
+      .links{display:none}
+      .cards{grid-template-columns:repeat(2,1fr)}
+      .why-grid{grid-template-columns:1fr 1fr}
+      .contact-grid{grid-template-columns:1fr 1fr}
+      .bottom-grid{grid-template-columns:1fr}
+      h1{font-size:48px}
+    }
+    @media(max-width:560px){
+      .cards,.why-grid,.contact-grid{grid-template-columns:1fr}
+      .hero{min-height:500px}
+      .hero-inner{padding:50px 0}
+      h1{font-size:41px}
+      nav{padding:10px 16px}
+      .brand div:last-child{font-size:14px}
+    }
+  </style>
+</head>
+<body>
+
+<div class="topbar">
+  <span>📍 Serving Los Angeles County, San Bernardino County and surrounding areas</span>
+  <a href="mailto:gtouchcleaningservices@outlook.com">✉️ gtouchcleaningservices@outlook.com</a>
+</div>
+
+<header>
+  <nav>
+    <a class="brand" href="#home">
+      <div class="logo">GT</div>
+      <div>GOLDEN TOUCH<small>CLEANING & MAINTENANCE LLC</small></div>
+    </a>
+    <div class="links">
+      <a href="#home">HOME</a>
+      <a href="#services">SERVICES</a>
+      <a href="#about">ABOUT US</a>
+      <a href="#why">WHY CHOOSE US</a>
+      <a href="#areas">SERVICE AREAS</a>
+      <a href="#contact">CONTACT</a>
+      <a class="btn" href="#quote">GET A FREE QUOTE</a>
+    </div>
+  </nav>
+</header>
+
+<section class="hero" id="home">
+  <div class="hero-inner">
+    <div class="eyebrow">PROFESSIONAL. RELIABLE. DETAIL-ORIENTED.</div>
+    <h1>PROFESSIONAL COMMERCIAL CLEANING SERVICES</h1>
+    <p>Dependable commercial cleaning and maintenance services for offices, clinics, buildings, and post-construction properties.</p>
+    <a class="btn" href="#quote">GET A FREE QUOTE</a>
+    <a class="btn outline" href="#services">OUR SERVICES</a>
+  </div>
+</section>
+
+<section class="section" id="services">
+  <h2 class="section-title">OUR COMMERCIAL CLEANING SERVICES</h2>
+  <div class="cards">
+    <div class="card"><div class="icon">🏢</div><h3>Office Cleaning</h3><p>Keep your workplace clean, healthy and productive.</p></div>
+    <div class="card"><div class="icon">✚</div><h3>Clinics & Medical Facilities</h3><p>Detailed cleaning for professional and medical environments.</p></div>
+    <div class="card"><div class="icon">🏬</div><h3>Commercial Buildings</h3><p>Cleaning for lobbies, common areas and commercial facilities.</p></div>
+    <div class="card"><div class="icon">🚧</div><h3>Post-Construction</h3><p>Removal of dust and debris after construction or remodeling.</p></div>
+    <div class="card"><div class="icon">✨</div><h3>Deep Cleaning</h3><p>Thorough cleaning for a deeper, healthier environment.</p></div>
+    <div class="card"><div class="icon">🧴</div><h3>Disinfection Services</h3><p>Disinfection services to help maintain a safer environment.</p></div>
+    <div class="card"><div class="icon">📅</div><h3>Recurring Cleaning</h3><p>Flexible scheduling to keep your facility consistently clean.</p></div>
+    <div class="card"><div class="icon">🧹</div><h3>Maintenance Cleaning</h3><p>Reliable ongoing cleaning support for your business.</p></div>
+  </div>
+</section>
+
+<section class="why" id="why">
+  <div class="why-wrap">
+    <h2>WHY CHOOSE GOLDEN TOUCH?</h2>
+    <div class="why-grid">
+      <div class="why-item"><h3>Professional & Reliable</h3><p>Dependable service focused on getting the job done right.</p></div>
+      <div class="why-item"><h3>Attention to Detail</h3><p>We take pride in every detail to deliver spotless results.</p></div>
+      <div class="why-item"><h3>Commercial Focused</h3><p>We understand the needs of offices and commercial properties.</p></div>
+      <div class="why-item"><h3>Quality Workmanship</h3><p>High standards and consistent service on every visit.</p></div>
+      <div class="why-item"><h3>Flexible Schedules</h3><p>We work around your business hours to minimize disruption.</p></div>
+      <div class="why-item"><h3>Healthier Environments</h3><p>Effective cleaning methods that promote cleaner spaces.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="contact-strip" id="contact">
+  <h2 class="section-title">CALL US TODAY!</h2>
+  <div class="contact-grid">
+    <div class="contact-card">
+      <span class="lang">ENGLISH</span>
+      <strong>EDDIE ZEPEDA</strong>
+      <a href="tel:+13238420927">323-842-0927</a>
+    </div>
+    <div class="contact-card">
+      <span class="lang">ENGLISH</span>
+      <strong>GRACE CALDERÓN</strong>
+      <a href="tel:+13237185187">323-718-5187</a>
+    </div>
+    <div class="contact-card es">
+      <span class="lang">ESPAÑOL</span>
+      <strong>WALTER LOPEZ</strong>
+      <a href="tel:+15623366488">562-336-6488</a>
+    </div>
+    <div class="contact-card es">
+      <span class="lang">ESPAÑOL</span>
+      <strong>JACQUELINE ROMERO</strong>
+      <a href="tel:+16268481170">626-848-1170</a>
+    </div>
+  </div>
+</section>
+
+<section class="bottom" id="about">
+  <div class="bottom-grid">
+    <div>
+      <h3>ABOUT US</h3>
+      <p>Golden Touch Cleaning & Maintenance LLC is a commercial cleaning company committed to providing dependable cleaning and maintenance services. Our goal is to create clean, safe and healthy environments for businesses, employees and customers.</p>
+      <p>We are committed to excellence, integrity and long-term relationships with the businesses we serve.</p>
+    </div>
+    <div id="areas">
+      <h3>SERVICE AREAS</h3>
+      <ul class="clean">
+        <li>Los Angeles County</li>
+        <li>San Bernardino County</li>
+        <li>Riverside County</li>
+        <li>Orange County</li>
+        <li>Ventura County</li>
+        <li>Surrounding areas</li>
+      </ul>
+    </div>
+    <div class="quote-box" id="quote">
+      <h3>REQUEST A FREE QUOTE</h3>
+      <form action="mailto:gtouchcleaningservices@outlook.com" method="post" enctype="text/plain">
+        <input name="Name" placeholder="Full Name" required>
+        <input name="Company" placeholder="Company Name">
+        <input name="Phone" placeholder="Phone Number" required>
+        <input name="Email" placeholder="Email Address" type="email">
+        <input name="Address" placeholder="Business Address">
+        <textarea name="Message" placeholder="Tell us what cleaning service you need"></textarea>
+        <button class="btn" type="submit">SEND REQUEST</button>
+      </form>
+      <p style="font-size:12px;color:#657080;margin-bottom:0;">This free form opens the visitor's email app to send the request.</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <strong>GOLDEN TOUCH CLEANING & MAINTENANCE LLC</strong><br>
+  <a href="tel:+15623366488">562-336-6488</a> ·
+  <a href="mailto:gtouchcleaningservices@outlook.com">gtouchcleaningservices@outlook.com</a><br><br>
+  © 2026 Golden Touch Cleaning & Maintenance LLC. All Rights Reserved.
+</footer>
+
+</body>
+</html>
